@@ -4,6 +4,22 @@
 
 The same list is in the repo as [`Documentation/BOM.csv`](https://github.com/MakersAsylumPrograms/IS_2026_W52_Cohort09_Team08/blob/main/Documentation/BOM.csv).
 
+| # | Component | Qty | Link | Note |
+|---|---|---|---|---|
+| 1 | ESP32-S3 DevKit (ESP32-S3-WROOM-1 N16R8) | 1 | [Link](https://robu.in/product/esp32-s3-devkit-esp32-s3-wroom-1-n16r8/) | Main microcontroller for Nekobot logic, display and servo control |
+| 2 | ST7789V 240x320 SPI 2.4-Inch TFT Display | 1 | [Link](https://robu.in/product/goldenmorning-st7789v-10p-240x320-spi-2-4-inch-tft-display/) | Facial expressions and break reminders |
+| 3 | TowerPro MG90S 360-Degree Continuous Rotation Servo | 1 | [Link](https://robu.in/product/towerpro-mg90s-mini-digital-360-degree-servo-2-2kg-0-08sec-13g/) | Pan rotation for head movement |
+| 4 | TowerPro MG90S 180-Degree Servo | 1 | [Link](https://robu.in/product/towerpro-mg90s-mini-digital-servo-motor-180-rotation-standard-quality/) | Tilt for head movement |
+| 5 | 2-Axis Pan-Tilt Bracket for SG90/MG90S | 1 | [Link](https://robu.in/product/2-axis-pan-tilt-camera-mount-camerasensors-servo-sg90s-mg90s/) | Mount for pan-tilt head movement |
+| 6 | SmartElex AM312 Mini PIR Motion Sensor | 1 | [Link](https://robu.in/product/smartelex-am312-pir-motion-sensor/) | Detect user presence at desk |
+| 7 | LM2596S DC-DC Buck Converter | 1 | [Link](https://robu.in/product/lm2596s-dc-dc-buck-converter-power-supply/) | Step 9V down to 5V for ESP32 and servos |
+| 8 | 9V battery connector 10 cm (pack of 5) | 1 | [Link](https://robu.in/product/9v-battery-connector-10cm-length/) | Connect 9V battery to buck converter |
+| 9 | Panasonic Alkaline 9V Battery | 1 | [Link](https://robu.in/product/panasonic-alkaline-9v-battery/) | Portable power source |
+| 10 | 65pcs Flexible Breadboard Jumper Wires | 1 | [Link](https://robu.in/product/65pcs-flexible-breadboard-jumper/) | Wiring and prototyping connections |
+
+<details>
+<summary>CSV (copy / paste)</summary>
+
 ```csv
 Name of the Material/Component,Quantity,Reference Link,Additional Note
 ESP32-S3 DevKit (ESP32-S3-WROOM-1 N16R8),1,https://robu.in/product/esp32-s3-devkit-esp32-s3-wroom-1-n16r8/,"Main microcontroller for Nekobot logic, display and servo control"
@@ -17,3 +33,5 @@ LM2596S DC-DC Buck Converter,1,https://robu.in/product/lm2596s-dc-dc-buck-conver
 Panasonic Alkaline 9V Battery,1,https://robu.in/product/panasonic-alkaline-9v-battery/,Portable power source
 65pcs Flexible Breadboard Jumper Wires,1,https://robu.in/product/65pcs-flexible-breadboard-jumper/,Wiring and prototyping connections
 ```
+
+</details>
